@@ -1,0 +1,15 @@
+{
+  "tool": "terser",
+  "version": "5.51.4",
+  "options": "compress passes=2; no mangling; comments=false",
+  "files": {
+    "model": {
+      "source": "573618a25a8a6baed48fa64348f4b77808cdae87dbbadbb6ca9ed1a29d135d09",
+      "packed": "59d30283f3ba72bc1e0449b6d81e91ea7e09d77480436d3afb6835d458c786e2"
+    },
+    "app": {
+      "source": "a2fda046000fb1dba49ca65057d74c44c9cc2dbc1d796bc9b032071e219a14ea",
+      "packed": "871eb34d9036ca5cdf34c64acb784a43e87e5dd5aaaeab5d3ac1862545c0bd19"
+    }
+  }
+}

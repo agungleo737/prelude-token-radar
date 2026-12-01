@@ -1,0 +1,6 @@
+out/
+out-repeat/
+node_modules/
+*.log
+*.tar.gz
+*.bundle

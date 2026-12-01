@@ -1,0 +1,16 @@
+{
+  "name": "prelude-token-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline, snapshot-driven token launch research for make.fun",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node main.ts",
+    "pack": "node scripts/pack-dashboard.mjs"
+  }
+}
